@@ -1,0 +1,1627 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Northeastern Consultants LLC (NEC Inspections) — welding inspection, welder qualification testing, coating inspection, NDE, QA/QC, drone inspection and imaging, bridge inspection, vendor surveillance, expediting, and technical consulting for industrial projects in Greater Pittsburgh and Western PA." />
+<link rel="canonical" href="https://necinspections.com/" />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Northeastern Consultants LLC" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://necinspections.com/" />
+<meta property="og:site_name" content="NEC Inspections" />
+<meta property="og:title" content="NEC Inspections" />
+<meta property="og:description" content="Independent welding inspection, welder qualification testing, coating inspection, NDE, QA/QC, drone imaging, and technical consulting. Pittsburgh, PA." />
+<meta property="og:locale" content="en_US" />
+<meta property="og:image" content="/og.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NEC Inspections" />
+<meta name="twitter:description" content="Independent welding inspection, welder qualification testing, coating inspection, NDE, QA/QC, drone imaging, and technical consulting. Pittsburgh, PA." />
+<meta name="twitter:image" content="/og.jpg" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.png" type="image/png" />
+<link rel="apple-touch-icon" href="assets/nec-logo.png" />
+<title>NEC Inspections — Northeastern Consultants LLC | Welding, WPQ Testing, NDE &amp; QA/QC</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Northeastern Consultants LLC",
+  "alternateName": "NEC Inspections",
+  "url": "https://necinspections.com/",
+  "email": "info@necinspections.com",
+  "telephone": "+1-724-417-0234",
+  "areaServed": "Greater Pittsburgh and Western Pennsylvania",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Pittsburgh",
+    "addressRegion": "PA",
+    "addressCountry": "US"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#05080b;
+    --bg-2:#030507;
+    --surface:#0d1319;
+    --surface-2:#121a22;
+    --ink:#e8eef4;
+    --ink-2:#aebfcc;
+    --ink-3:#7d92a5;
+    --line:#22303d;
+    --navy:#04070a;
+    --accent:#1e9dff;
+    --accent-deep:#0b6fc4;
+    --accent-soft:#0d2236;
+    --silver:#c9d6e2;
+    --dark-panel:#080d12;
+    --dark-panel-2:#101922;
+    --dark-line:#24384c;
+    --dark-ink:#eef4f8;
+    --dark-ink-2:#a9bfd0;
+    --good:#2fbf71;
+    --radius:6px;
+    --shadow:0 18px 40px -18px rgba(0,0,0,.8);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Source Sans 3", system-ui, sans-serif;
+    font-size:17px; line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Archivo", system-ui, sans-serif; line-height:1.08; margin:0; letter-spacing:-.01em}
+  .mono{font-family:"IBM Plex Mono", ui-monospace, monospace; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; font-weight:600}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 22px}
+
+  /* ---------- header ----------
+     The bar carries the scene from the back of the NEC business card —
+     cooling towers, the Pittsburgh bridge & skyline, and the pipelines —
+     as a full-width backdrop behind the NEC brand and nav, darkened on
+     the left so the brand stays readable. */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    color:#fff;
+    border-bottom:3px solid var(--accent);
+    background:
+      linear-gradient(90deg, rgba(4,7,10,.55) 0%, rgba(4,7,10,.45) 30%, rgba(4,7,10,.50) 58%, rgba(4,7,10,.28) 100%),
+      url("assets/header-scene.jpg") 40% 62% / cover no-repeat,
+      var(--navy);
+    box-shadow:0 12px 28px -14px rgba(0,0,0,.8);
+  }
+  .bar{display:flex; align-items:center; gap:26px; padding-top:20px; padding-bottom:20px; min-height:106px}
+  .brand{display:flex; align-items:center; gap:11px; text-decoration:none; white-space:nowrap}
+  .brand .globe{flex:none; filter:drop-shadow(0 1px 4px rgba(0,0,0,.7))}
+  .brand .nec{font-family:"Archivo",sans-serif; font-weight:900; font-size:1.55rem; letter-spacing:.02em;
+    background:linear-gradient(180deg,#f7fbfe 0%,#c3d9ec 38%,#6fb3ea 62%,#dcebf7 100%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent;
+    filter:drop-shadow(0 1px 3px rgba(0,0,0,.65))}
+  .brand .nec span{-webkit-text-fill-color:var(--accent); color:var(--accent)}
+  .brand .full{font-size:.82rem; color:#cfe0ee; font-weight:600; letter-spacing:.02em; text-shadow:0 1px 6px rgba(0,0,0,.85)}
+  .scene-drone{
+    flex:none; width:60px; height:60px; object-fit:cover;
+    border-radius:8px; border:2px solid rgba(143,208,255,.9);
+    box-shadow:0 10px 20px -8px rgba(0,0,0,.85);
+  }
+  @media (max-width:1100px){ .scene-drone{display:none} }
+  nav.main{margin-left:auto; display:flex; gap:4px; align-items:center; flex-wrap:wrap}
+  nav.main a{
+    color:#eef5fb; text-decoration:none; font-weight:600; font-size:.95rem;
+    padding:7px 11px; border-radius:4px; text-shadow:0 1px 5px rgba(0,0,0,.8);
+  }
+  nav.main a:hover{background:rgba(4,7,10,.55); color:#fff}
+  nav.main a.cta{background:var(--accent); color:#fff; margin-left:8px; padding:9px 16px; text-shadow:none}
+  nav.main a.cta:hover{background:#0b6fc4}
+  @media (max-width:900px){
+    header.site{
+      background:
+        linear-gradient(90deg, rgba(4,7,10,.55) 0%, rgba(4,7,10,.45) 55%, rgba(4,7,10,.42) 100%),
+        url("assets/header-scene.jpg") 40% 62% / cover no-repeat,
+        var(--navy);
+    }
+    .brand .full{display:none}
+    nav.main a:not(.cta){display:none}
+    .bar{gap:12px; min-height:86px; padding-top:14px; padding-bottom:14px}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:56px 0 64px; background:radial-gradient(1000px 460px at 88% -10%, rgba(30,157,255,.16), rgba(30,157,255,0) 60%), linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%)}
+  .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:52px; align-items:center}
+  .hero .kicker{color:var(--accent); display:flex; align-items:center; gap:10px; margin-bottom:18px}
+  .hero .kicker::before{content:""; width:34px; height:3px; background:var(--accent)}
+  .hero h1{font-size:clamp(2.3rem, 5vw, 3.7rem); font-weight:900}
+  .hero h1 em{font-style:normal; color:var(--accent)}
+  .hero p.lede{font-size:1.2rem; color:var(--ink-2); margin:20px 0 16px; max-width:36rem}
+  .hero-motto{font-family:"Archivo",sans-serif; font-weight:800; font-size:1.12rem; color:var(--ink); margin:0 0 26px; max-width:36rem}
+  .hero-ctas{display:flex; gap:12px; flex-wrap:wrap}
+  .hero-contact{margin:18px 0 0; color:var(--ink-2); font-size:1rem}
+  .hero-contact .mono{color:var(--ink-3); margin-right:8px}
+  .hero-contact a{color:var(--accent); font-weight:700; text-decoration:none; word-break:break-all}
+  .hero-contact a:hover{text-decoration:underline}
+  .hero-contact a.tel{color:var(--ink); font-weight:600}
+  .btn{
+    display:inline-flex; align-items:center; gap:9px;
+    font-family:"Archivo",sans-serif; font-weight:700; font-size:1rem;
+    text-decoration:none; padding:14px 22px; border-radius:var(--radius);
+    border:2px solid transparent; cursor:pointer; background:none; color:inherit;
+  }
+  .btn-primary{background:var(--accent); color:#fff}
+  .btn-primary:hover{background:#0b6fc4}
+  .btn-ghost{border-color:var(--ink); color:var(--ink); background:transparent}
+  .btn-ghost:hover{background:var(--ink); color:var(--bg)}
+  .hero-points{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:34px; border-top:1px solid var(--line); padding-top:20px}
+  .hero-points div + div{border-left:1px solid var(--line); padding-left:22px}
+  @media (max-width:640px){
+    .hero-points{grid-template-columns:1fr; gap:14px}
+    .hero-points div + div{border-left:none; padding-left:0}
+  }
+  .hero-points strong{font-family:"Archivo",sans-serif; display:block; font-size:1.02rem}
+  .hero-points span{color:var(--ink-3); font-size:.92rem}
+  /* hero montage — echoes the business card's back: skyline, plant, pipeline, drone */
+  .hero-collage{display:grid; gap:12px; position:relative}
+  .hc-main{position:relative; margin:0; border-radius:10px; overflow:hidden; box-shadow:var(--shadow); background:var(--surface)}
+  .hc-main > img{aspect-ratio:16/10.8; object-fit:cover; width:100%; object-position:50% 22%}
+  .hc-main::before,.hc-main::after{
+    content:""; position:absolute; z-index:2; pointer-events:none;
+    width:15px; height:150px; top:-42px;
+    transform:rotate(38deg); border-radius:3px;
+  }
+  .hc-main::before{right:30px; background:linear-gradient(180deg,#5db9ff, var(--accent-deep))}
+  .hc-main::after{right:56px; background:linear-gradient(180deg,#eef5fa, #8ea9bd)}
+  .hc-tiles{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+  .hc-tile{position:relative; margin:0; border-radius:8px; overflow:hidden; box-shadow:var(--shadow); background:var(--surface)}
+  .hc-tile img{aspect-ratio:4/3.1; object-fit:cover; width:100%; height:100%}
+  .hc-tile::before{
+    content:""; position:absolute; z-index:2; top:-16px; right:12px;
+    width:8px; height:52px; transform:rotate(38deg); border-radius:2px;
+    background:linear-gradient(180deg,#5db9ff, var(--accent-deep));
+  }
+  .hc-tile figcaption{
+    position:absolute; z-index:3; left:0; right:0; bottom:0;
+    padding:16px 10px 7px;
+    background:linear-gradient(180deg, rgba(3,7,10,0), rgba(3,7,10,.88));
+    color:#fff; font-family:"IBM Plex Mono",monospace; font-size:.62rem; font-weight:600;
+    letter-spacing:.07em; text-transform:uppercase; line-height:1.35;
+  }
+  .hero-cap{
+    position:absolute; z-index:3; left:16px; bottom:16px; right:16px;
+    background:var(--navy); color:#fff; border-radius:var(--radius);
+    padding:12px 16px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+  }
+  .hero-cap .mono{color:#8fd0ff}
+  .hero-cap p{margin:2px 0 0; font-size:.95rem; font-weight:600}
+  @media (max-width:900px){
+    .hero{padding:38px 0 48px}
+    .hero-grid{grid-template-columns:1fr; gap:34px}
+  }
+  @media (max-width:480px){
+    .hc-tile figcaption{font-size:.55rem; padding:12px 7px 6px}
+    .hero-cap{left:10px; right:10px; bottom:10px; padding:10px 12px}
+  }
+
+  /* ---------- service strip ---------- */
+  .strip{background:var(--surface); border-block:1px solid var(--line)}
+  .strip .wrap{display:flex; align-items:center; gap:18px; padding-top:18px; padding-bottom:18px; flex-wrap:wrap}
+  .strip .mono{color:var(--ink-3)}
+  .strip ul{list-style:none; margin:0; padding:0; display:flex; gap:10px; flex-wrap:wrap}
+  .strip li{font-weight:700; font-size:.95rem; background:var(--surface-2); border:1px solid var(--line); padding:7px 14px; border-radius:999px}
+  .strip li a{text-decoration:none}
+  .strip li a:hover{color:var(--accent)}
+
+  /* ---------- sections ---------- */
+  section.block{padding:72px 0}
+  section.block.alt{background:var(--surface); border-block:1px solid var(--line)}
+  .sec-head{max-width:48rem; margin-bottom:42px}
+  .sec-head .mono{color:var(--accent); display:block; margin-bottom:12px}
+  .sec-head h2{font-size:clamp(1.8rem, 3.4vw, 2.5rem); font-weight:800}
+  .sec-head p{color:var(--ink-2); font-size:1.1rem; margin:14px 0 0}
+
+  /* ---------- services ---------- */
+  .svc{
+    display:grid; grid-template-columns:340px 1fr; gap:38px;
+    padding:34px 0; border-top:1px solid var(--line); align-items:start;
+    scroll-margin-top:126px;
+  }
+  .svc:first-of-type{border-top:none; padding-top:6px}
+  .svc img{border-radius:8px; aspect-ratio:4/3; object-fit:cover; width:100%; box-shadow:var(--shadow)}
+  /* paired real job photos in the full-width service rows */
+  .svc-photos{display:grid; gap:12px}
+  .svc-photos img + img{aspect-ratio:16/10}
+  .svc .num{color:var(--accent); margin-bottom:8px; display:block}
+  .svc h3{font-size:1.55rem; font-weight:800; margin-bottom:10px}
+  .svc p{color:var(--ink-2); margin:0 0 16px; max-width:46rem}
+  .gets{display:grid; grid-template-columns:1fr 1fr; gap:8px 26px; margin:0 0 20px; padding:0; list-style:none; max-width:46rem}
+  .gets li{padding-left:22px; position:relative; font-size:.99rem}
+  .gets li::before{content:""; position:absolute; left:0; top:.52em; width:11px; height:6px; border-left:3px solid var(--accent); border-bottom:3px solid var(--accent); transform:rotate(-45deg) translateY(-2px)}
+  .prep{font-size:.95rem; color:var(--ink-2); background:var(--surface-2); border:1px solid var(--line); border-radius:var(--radius); padding:12px 16px; max-width:46rem; margin:0 0 20px}
+  .prep strong{font-family:"Archivo",sans-serif; color:var(--ink)}
+  section.block.alt .prep{background:var(--bg)}
+  .link-btn{
+    background:none; border:none; padding:0; cursor:pointer;
+    font-family:"Archivo",sans-serif; font-weight:700; font-size:.98rem; color:var(--accent);
+    display:inline-flex; align-items:center; gap:7px;
+  }
+  .link-btn:hover{text-decoration:underline}
+  @media (max-width:820px){
+    .svc{grid-template-columns:1fr; gap:20px}
+    .gets{grid-template-columns:1fr}
+  }
+  .svc-cards{display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:10px}
+  .svc-card{background:var(--surface); border:1px solid var(--line); border-radius:10px; overflow:hidden; scroll-margin-top:126px; display:flex; flex-direction:column}
+  .svc-card img{aspect-ratio:16/8.5; object-fit:cover; width:100%}
+  /* paired real job photos as a card header collage */
+  .card-photos{display:grid; grid-template-columns:1.55fr 1fr; gap:3px; aspect-ratio:16/8.5; background:var(--surface-2)}
+  .svc-card .card-photos img{aspect-ratio:unset; width:100%; height:100%; min-height:0}
+  /* four-photo header collage (QA/QC card) */
+  .card-photos.quad{grid-template-columns:1fr 1fr; aspect-ratio:16/10.5}
+  .svc-card .body{padding:24px 24px 26px; display:flex; flex-direction:column; flex:1}
+  .svc-card .num{color:var(--accent); margin-bottom:8px; display:block}
+  .svc-card h3{font-size:1.32rem; font-weight:800; margin-bottom:9px}
+  .svc-card p{color:var(--ink-2); margin:0 0 14px}
+  .svc-card .gets{grid-template-columns:1fr; margin-bottom:16px}
+  .svc-card .prep{margin-bottom:18px}
+  .svc-card .link-btn{margin-top:auto; align-self:flex-start}
+  @media (max-width:820px){ .svc-cards{grid-template-columns:1fr} }
+
+  /* ---------- selector ---------- */
+  .selector{background:var(--dark-panel); border:1px solid var(--dark-line); color:var(--dark-ink); border-radius:12px; padding:38px}
+  .selector .mono{color:#8fd0ff}
+  .selector h3{font-size:1.6rem; font-weight:800; margin:10px 0 8px}
+  .selector > p{color:var(--dark-ink-2); margin:0 0 8px; max-width:44rem}
+  .sel-progress{display:flex; gap:8px; margin:22px 0 26px; flex-wrap:wrap}
+  .sel-progress span{font-family:"IBM Plex Mono",monospace; font-size:.75rem; letter-spacing:.06em; text-transform:uppercase; font-weight:600; padding:7px 12px; border-radius:999px; border:1.5px solid var(--dark-line); color:var(--dark-ink-2)}
+  .sel-progress span.on{background:var(--accent); border-color:var(--accent); color:#fff}
+  .sel-progress span.done{border-color:var(--accent); color:#8fd0ff}
+  .sel-q{font-family:"Archivo",sans-serif; font-weight:800; font-size:1.25rem; margin:0 0 16px}
+  .sel-opts{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:24px}
+  @media (max-width:700px){ .sel-opts{grid-template-columns:1fr} .selector{padding:26px 20px} }
+  .sel-opts button{
+    text-align:left; font:inherit; cursor:pointer;
+    background:var(--dark-panel-2); color:var(--dark-ink);
+    border:1.5px solid var(--dark-line); border-radius:var(--radius); padding:15px 17px;
+  }
+  .sel-opts button strong{display:block; font-family:"Archivo",sans-serif; font-size:1rem; margin-bottom:2px}
+  .sel-opts button span{color:var(--dark-ink-2); font-size:.92rem; line-height:1.4; display:block}
+  .sel-opts button:hover{border-color:#3d6a94}
+  .sel-opts button[aria-pressed="true"]{border-color:var(--accent); background:#0e2a44; box-shadow:inset 0 0 0 1px var(--accent)}
+  .sel-nav{display:flex; gap:12px; flex-wrap:wrap; align-items:center}
+  .btn-light{border-color:#3d6a94; color:#fff}
+  .btn-light:hover{background:#fff; color:var(--dark-panel)}
+  .btn[disabled]{opacity:.45; cursor:not-allowed}
+  .sel-result{display:none; margin-top:28px; border-top:1px solid var(--dark-line); padding-top:26px}
+  .sel-result.show{display:block}
+  .sel-result .primary-rec{background:var(--dark-panel-2); border:1.5px solid var(--accent); border-radius:10px; padding:22px}
+  .sel-result .primary-rec .mono{color:#8fd0ff}
+  .sel-result .primary-rec h4{font-family:"Archivo",sans-serif; font-size:1.45rem; margin:8px 0 8px}
+  .sel-result .primary-rec p{color:var(--dark-ink-2); margin:0}
+  .sel-support{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px}
+  @media (max-width:700px){ .sel-support{grid-template-columns:1fr} }
+  .sel-support div{background:var(--dark-panel-2); border:1px solid var(--dark-line); border-radius:var(--radius); padding:15px 17px}
+  .sel-support strong{font-family:"Archivo",sans-serif; display:block; margin-bottom:3px}
+  .sel-support span{color:var(--dark-ink-2); font-size:.93rem}
+  .sel-check{margin:20px 0 4px}
+  .sel-check h5{font-family:"Archivo",sans-serif; font-size:1.05rem; margin:0 0 10px}
+  .sel-check ul{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:8px 26px}
+  @media (max-width:700px){ .sel-check ul{grid-template-columns:1fr} }
+  .sel-check li{padding-left:22px; position:relative; font-size:.97rem; color:var(--dark-ink)}
+  .sel-check li::before{content:""; position:absolute; left:0; top:.52em; width:11px; height:6px; border-left:3px solid var(--accent); border-bottom:3px solid var(--accent); transform:rotate(-45deg) translateY(-2px)}
+  .sel-actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:22px}
+
+  /* ---------- capabilities ---------- */
+  .cap-grid{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+  @media (max-width:820px){ .cap-grid{grid-template-columns:1fr} }
+  .cap{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:26px}
+  section.block.alt .cap{background:var(--bg)}
+  .cap h3{font-size:1.25rem; font-weight:800; margin-bottom:14px}
+  .cap .gets{grid-template-columns:1fr; max-width:none; margin-bottom:0}
+  .cap p{color:var(--ink-2); margin:0 0 12px}
+  .cap p:last-child{margin-bottom:0}
+  .methods{display:flex; flex-wrap:wrap; gap:9px; margin-top:4px}
+  .methods span{font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:600; letter-spacing:.05em; background:var(--accent-soft); color:var(--ink); border:1px solid var(--line); border-radius:4px; padding:6px 11px}
+
+  /* ---------- industries ---------- */
+  .ind-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+  @media (max-width:980px){ .ind-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:540px){ .ind-grid{grid-template-columns:1fr} }
+  .ind-photos{display:grid; grid-template-columns:repeat(5,1fr); gap:16px; margin-bottom:16px}
+  @media (max-width:980px){ .ind-photos{grid-template-columns:1fr 1fr} }
+  @media (max-width:540px){ .ind-photos{grid-template-columns:1fr} }
+  .ind-photos img{aspect-ratio:4/3; object-fit:cover; width:100%; border-radius:var(--radius); border:1px solid var(--line)}
+  .ind .ai-photos{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:2px 0 14px}
+  .ind .ai-photos img{aspect-ratio:3/3.4; object-fit:cover; width:100%; border-radius:4px}
+  .ind{border:1px solid var(--line); border-top:4px solid var(--accent); border-radius:var(--radius); padding:20px; background:var(--surface)}
+  .ind h3{font-size:1.08rem; font-weight:800; margin-bottom:7px}
+  .ind p{color:var(--ink-2); font-size:.94rem; margin:0}
+
+  /* ---------- companies / experience ---------- */
+  .comp-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:14px}
+  @media (max-width:980px){ .comp-grid{grid-template-columns:repeat(3,1fr)} }
+  @media (max-width:640px){ .comp-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:380px){ .comp-grid{grid-template-columns:1fr} }
+  .comp{
+    border:1px solid var(--line); border-top:3px solid var(--silver);
+    border-radius:var(--radius); padding:20px 16px; background:var(--surface);
+    display:flex; align-items:center; justify-content:center; text-align:center; min-height:84px;
+  }
+  .comp span{font-family:"Archivo",sans-serif; font-weight:800; font-size:1.05rem; line-height:1.25; letter-spacing:.01em}
+  .comp-note{color:var(--ink-3); font-size:.95rem; margin:18px 0 0}
+
+  /* ---------- process ---------- */
+  .steps{display:grid; grid-template-columns:repeat(5,1fr); gap:18px}
+  .step{background:var(--surface); border:1px solid var(--line); border-top:4px solid var(--accent); border-radius:var(--radius); padding:22px 20px}
+  .step .n{font-family:"IBM Plex Mono",monospace; font-weight:600; font-size:1.5rem; color:var(--accent); display:block; margin-bottom:11px}
+  .step h3{font-size:1.12rem; font-weight:800; margin-bottom:8px}
+  .step p{color:var(--ink-2); margin:0; font-size:.97rem}
+  @media (max-width:980px){ .steps{grid-template-columns:1fr 1fr} }
+  @media (max-width:540px){ .steps{grid-template-columns:1fr} }
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:48px; align-items:center}
+  .about-grid img{border-radius:8px; aspect-ratio:4/3; object-fit:cover; width:100%; box-shadow:var(--shadow)}
+  .about-grid h2{font-size:clamp(1.8rem,3.4vw,2.4rem); font-weight:800; margin-bottom:16px}
+  .about-grid .mono{color:var(--accent); display:block; margin-bottom:12px}
+  .about-grid p{color:var(--ink-2); margin:0 0 14px}
+  .about-grid p strong{color:var(--ink)}
+  .sig{font-family:"Archivo",sans-serif; font-weight:800; font-size:1.15rem; margin-top:20px}
+  .sig span{display:block; font-family:"Source Sans 3",sans-serif; font-weight:600; color:var(--ink-3); font-size:.95rem}
+  .sig .sig-contact{margin-top:8px; font-size:1rem; color:var(--ink-2)}
+  .sig .sig-contact a{color:var(--accent); font-weight:700; text-decoration:none; word-break:break-all}
+  .sig .sig-contact a:hover{text-decoration:underline}
+  .about-logo{margin:24px 0 0; background:#fff; border-radius:8px; padding:14px 18px; max-width:340px; box-shadow:var(--shadow)}
+  .about-logo img{aspect-ratio:auto; object-fit:contain; box-shadow:none; border-radius:0}
+  .footer-contact{margin:10px 0 0; font-size:.95rem; color:#a9bfd0}
+  .footer-contact a{color:#8fd0ff; font-weight:700; text-decoration:none; word-break:break-all}
+  .footer-contact a:hover{text-decoration:underline}
+  @media (max-width:860px){ .about-grid{grid-template-columns:1fr; gap:28px} }
+
+  /* ---------- faq ---------- */
+  .faq{max-width:52rem}
+  .faq details{border-top:1px solid var(--line); padding:18px 0}
+  .faq details:last-child{border-bottom:1px solid var(--line)}
+  .faq summary{
+    font-family:"Archivo",sans-serif; font-weight:700; font-size:1.08rem; cursor:pointer;
+    list-style:none; display:flex; justify-content:space-between; gap:16px; align-items:center;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+"; color:var(--accent); font-size:1.5rem; font-weight:800; line-height:1}
+  .faq details[open ] summary::after{content:"–"}
+  .faq p{color:var(--ink-2); margin:10px 0 2px; max-width:44rem}
+
+  /* ---------- contact / request ---------- */
+  .contact-grid{display:grid; grid-template-columns:.85fr 1.15fr; gap:48px; align-items:start}
+  .contact-info h2{font-size:clamp(1.8rem,3.4vw,2.4rem); font-weight:800; margin-bottom:14px}
+  .contact-info .mono{color:var(--accent); display:block; margin-bottom:12px}
+  .contact-info p{color:var(--ink-2); margin:0 0 20px}
+  .info-row{border-top:1px solid var(--line); padding:14px 0}
+  .info-row .mono{color:var(--ink-3); margin-bottom:3px; display:block}
+  .info-row a{font-family:"Archivo",sans-serif; font-weight:700; font-size:1.12rem; color:var(--accent); text-decoration:none; word-break:break-all}
+  .info-row a:hover{text-decoration:underline}
+  .info-row p{margin:0; color:var(--ink); font-weight:600}
+  form.request{
+    background:var(--surface); border:1px solid var(--line); border-radius:10px;
+    padding:28px; box-shadow:var(--shadow);
+  }
+  form.request h3{font-size:1.3rem; font-weight:800; margin-bottom:6px}
+  form.request > p{color:var(--ink-2); margin:0 0 22px; font-size:.98rem}
+  .frow{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+  .field{margin-bottom:16px}
+  .field label{display:block; font-weight:700; font-size:.92rem; margin-bottom:6px}
+  .field label span{color:var(--ink-3); font-weight:400}
+  .field input,.field select,.field textarea{
+    width:100%; font:inherit; font-size:1rem; color:var(--ink);
+    background:var(--bg); border:1.5px solid var(--line); border-radius:var(--radius);
+    padding:11px 12px;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent); outline-offset:1px; border-color:var(--accent)}
+  .field textarea{resize:vertical; min-height:96px}
+  .form-actions{display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-top:6px}
+  .form-note{color:var(--ink-3); font-size:.9rem; margin-top:14px}
+  .result{
+    display:none; margin-top:20px; border:1.5px solid var(--good); border-radius:var(--radius);
+    padding:16px 18px; background:var(--surface-2);
+  }
+  .result.show{display:block}
+  .result strong{font-family:"Archivo",sans-serif}
+  .result pre{
+    white-space:pre-wrap; font-family:"IBM Plex Mono",monospace; font-size:.85rem;
+    background:var(--bg); border:1px solid var(--line); border-radius:4px; padding:12px; margin:12px 0; color:var(--ink);
+  }
+  .result .form-actions{margin-top:4px}
+  .btn-small{padding:10px 16px; font-size:.92rem}
+  @media (max-width:900px){ .contact-grid{grid-template-columns:1fr; gap:34px} .frow{grid-template-columns:1fr} form.request{padding:22px 18px} }
+
+  /* ---------- footer ---------- */
+  footer.site{background:var(--navy); color:#c7d6e2; padding:44px 0 34px; margin-top:0}
+  footer.site .cols{display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap}
+  footer.site .brand .full{color:#93a9bc}
+  footer.site nav{display:flex; gap:18px; flex-wrap:wrap}
+  footer.site nav a{color:#dbe7f0; text-decoration:none; font-weight:600; font-size:.95rem}
+  footer.site nav a:hover{text-decoration:underline}
+  footer.site .fine{border-top:1px solid #22303d; margin-top:30px; padding-top:18px; font-size:.88rem; color:#8299ad; display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap}
+  .card-strip{
+    margin-top:30px; background:linear-gradient(90deg, var(--accent-deep), var(--accent));
+    border-radius:var(--radius); padding:11px 16px;
+    display:flex; flex-wrap:wrap; gap:8px 14px; justify-content:center;
+    font-family:"IBM Plex Mono",monospace; font-size:.78rem; font-weight:600; letter-spacing:.07em; text-transform:uppercase; color:#fff;
+  }
+  .card-strip span + span::before{content:"|"; margin-right:14px; opacity:.6}
+
+  /* ---------- print: Letter, light paper, dark text ---------- */
+  @media print{
+    @page{size:letter; margin:0.5in}
+    :root{
+      --bg:#fff;
+      --bg-2:#fff;
+      --surface:#fff;
+      --surface-2:#fff;
+      --ink:#111;
+      --ink-2:#222;
+      --ink-3:#333;
+      --line:#bbb;
+      --navy:#fff;
+      --accent:#0b3d66;
+      --accent-deep:#0b3d66;
+      --accent-soft:#fff;
+      --silver:#333;
+      --dark-panel:#fff;
+      --dark-panel-2:#fff;
+      --dark-line:#bbb;
+      --dark-ink:#111;
+      --dark-ink-2:#222;
+      --shadow:none;
+    }
+    html,body{
+      background:#fff !important;
+      color:#111 !important;
+      font-size:10.5pt;
+      line-height:1.4;
+      -webkit-print-color-adjust:exact;
+      print-color-adjust:exact;
+    }
+    *{box-shadow:none !important; text-shadow:none !important}
+    a{color:#0b3d66 !important; text-decoration:underline}
+    strong,[style*="color:var(--ink)"]{color:#111 !important}
+    .wrap{max-width:none; padding:0}
+    header.site{
+      position:static !important;
+      color:#111 !important;
+      background:#fff !important;
+      border-bottom:2px solid #111;
+    }
+    .bar{min-height:0 !important; padding-top:0 !important; padding-bottom:8px !important; gap:12px}
+    .brand .full{display:inline !important; color:#111 !important}
+    .brand .nec,.brand .nec span{
+      background:none !important;
+      -webkit-text-fill-color:#111 !important;
+      color:#111 !important;
+      filter:none !important;
+    }
+    .brand .nec span{-webkit-text-fill-color:#0b6fc4 !important; color:#0b6fc4 !important}
+    .scene-drone{
+      display:block !important;
+      width:42px !important;
+      height:42px !important;
+      max-width:42px !important;
+      max-height:42px !important;
+      border-color:#111;
+    }
+    nav.main{display:none !important}
+    header.site::after{
+      content:"";
+      display:block;
+      height:0.48in;
+      margin-top:6px;
+      border:1px solid #ccc;
+      background:url("assets/header-scene.jpg") 40% 62% / cover no-repeat;
+    }
+    .hero,.hero-grid,section.block,section.block.alt,.strip,footer.site{
+      background:#fff !important;
+      color:#111 !important;
+      border-color:#ccc !important;
+    }
+    .hero{padding:12px 0 10px !important}
+    .hero-grid,.svc,.about-grid,.contact-grid,.cap-grid,.svc-cards{
+      grid-template-columns:1fr !important;
+      gap:12px !important;
+    }
+    .hero h1{font-size:22pt !important}
+    .hero h1,.hero-motto,.hero-points strong,.sec-head h2,.svc h3,.svc-card h3,.about-grid h2,.contact-info h2,form.request h3,.selector h3,.sel-q,.step h3,.cap h3,.ind h3,h1,h2,h3,h4,h5{
+      color:#111 !important;
+    }
+    .hero h1 em{color:#0b6fc4 !important}
+    p,li,span,label,figcaption,.hero p.lede,.hero-contact,.hero-points span,.sec-head p,.svc p,.svc-card p,.about-grid p,.contact-info p,.prep,.form-note,.ind p,.step p,.comp-note,.faq p,.sel-support span,.selector > p,.sig span{
+      color:#222 !important;
+    }
+    .mono,.hero .kicker,.sec-head .mono,.svc .num,.svc-card .num,.about-grid .mono,.contact-info .mono,.info-row .mono,.hero-cap .mono{
+      color:#0b3d66 !important;
+    }
+    .hero-contact a,.sig .sig-contact a,.info-row a,.footer-contact a,.link-btn{color:#0b3d66 !important}
+    .btn,.btn-primary,.btn-ghost,.btn-light{
+      background:#fff !important;
+      color:#111 !important;
+      border:1.5px solid #111 !important;
+      padding:6px 10px !important;
+    }
+    .hero-points{margin-top:12px; padding-top:10px; gap:10px}
+    .hero-points div + div{border-left:1px solid #ccc; padding-left:10px}
+    .strip{border-block:1px solid #ccc}
+    .strip .wrap{padding-top:8px; padding-bottom:8px}
+    .strip li{background:#fff !important; border-color:#bbb; color:#111 !important}
+    .svc,.svc-card,.cap,.ind,.step,.comp,.selector,.primary-rec,.sel-support div,form.request,.about-logo,.prep,.sel-opts button{
+      background:#fff !important;
+      color:#111 !important;
+      border-color:#ccc !important;
+    }
+    .svc-card,.hc-main,.hc-tile,.about-logo,.card-photos{overflow:visible !important}
+    .svc{padding:12px 0 !important; border-top:1px solid #ccc}
+    .svc-card .body,.cap,.selector,form.request{padding:12px !important}
+    section.block{padding:12px 0 !important}
+    .sec-head{margin-bottom:12px !important}
+    h2,h3,.sec-head,.mono{break-after:avoid; page-break-after:avoid}
+    .sec-head{break-inside:avoid; page-break-inside:avoid}
+    .prep,.gets li,.faq details,.info-row,.step,.comp,.ind,figure.hc-tile{
+      break-inside:avoid;
+      page-break-inside:avoid;
+    }
+    img:not(.scene-drone),.svc img,.svc-card img,.svc-photos img,.svc-photos img + img,.card-photos img,.ind-photos img,.about-grid img,.hc-main > img,.hc-tile img{
+      break-inside:avoid;
+      page-break-inside:avoid;
+      max-width:100% !important;
+      width:100% !important;
+      height:auto !important;
+      max-height:2.35in !important;
+      aspect-ratio:auto !important;
+      object-fit:cover;
+    }
+    .svc-photos,.card-photos,.card-photos.quad,.hc-tiles,.ind-photos,.ind .ai-photos{
+      display:grid !important;
+      grid-template-columns:1fr 1fr !important;
+      gap:8px !important;
+      aspect-ratio:auto !important;
+    }
+    .about-logo img{max-height:1.6in !important; object-fit:contain; width:auto !important}
+    .svc-card img,.card-photos img{max-height:1.55in !important}
+    .svc-card,.cap,.ind,.step,.comp{break-inside:avoid; page-break-inside:avoid}
+    .hc-main::before,.hc-main::after,.hc-tile::before{display:none !important}
+    .hero-cap,.hc-tile figcaption{
+      position:static !important;
+      background:#fff !important;
+      color:#111 !important;
+      padding:6px 0 0 !important;
+    }
+    .hc-tile{display:flex; flex-direction:column}
+    .hc-tile img{max-height:1.5in !important; order:1}
+    .hc-tile figcaption{order:2}
+    .selector{padding:12px !important; border:1px solid #ccc}
+    .sel-opts{grid-template-columns:1fr 1fr !important}
+    .sel-opts button,.sel-progress span{
+      background:#fff !important;
+      color:#111 !important;
+      border-color:#bbb !important;
+    }
+    .sel-opts button span,.sel-opts button strong,.sel-progress span{color:#111 !important}
+    .methods span{background:#fff !important; color:#111 !important; border-color:#bbb}
+    .field input,.field select,.field textarea,.result pre{
+      background:#fff !important;
+      color:#111 !important;
+      border-color:#999 !important;
+    }
+    .frow{grid-template-columns:1fr 1fr !important}
+    .faq details{border-color:#ccc}
+    .faq details > *:not(summary){display:block !important}
+    .faq summary::after,.faq details[open] summary::after{content:none !important}
+    footer.site{padding:12px 0 0 !important}
+    footer.site .brand .full,footer.site nav a,.footer-contact,.footer-contact a,footer.site .fine,footer.site .fine a{
+      color:#111 !important;
+    }
+    footer.site .fine{border-top:1px solid #ccc}
+    .card-strip{background:#fff !important; color:#111 !important; border:1px solid #111}
+    .card-strip span + span::before{opacity:1}
+    .about-logo{border:1px solid #ccc; padding:8px; max-width:240px}
+    .result{display:none !important}
+    .hero-collage,.svc-photos,.card-photos{break-inside:auto; page-break-inside:auto}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Northeastern Consultants LLC — home">
+      <svg class="globe" width="36" height="36" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="23" r="18" stroke="#8fd0ff" stroke-width="2.5"/><ellipse cx="24" cy="23" rx="8.5" ry="18" stroke="#1e9dff" stroke-width="2"/><path d="M6 23h36M9 14.5h30M9 31.5h30" stroke="#1e9dff" stroke-width="2"/><path d="M4 40c11 6 29 6 40-2" stroke="#8fd0ff" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <span class="nec">NEC<span>.</span></span>
+      <span class="full">Northeastern Consultants LLC</span>
+    </a>
+    <img class="scene-drone" src="assets/drone-sunset.jpg" alt="Inspection drone in flight at sunset beside high-voltage transmission towers" />
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#selector">Service selector</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#industries">Industries</a>
+      <a href="#experience">Experience</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a class="cta" href="#request">Start an inquiry</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="mono kicker">Inspection • Engineering • Solutions</p>
+        <h1>Building a safer, stronger <em>tomorrow.</em></h1>
+        <p class="lede">Northeastern Consultants LLC provides welding inspection, welder qualification testing, coating inspection, nondestructive examination, QA/QC support, drone inspection and imaging, bridge inspection, vendor surveillance, expediting, and technical consulting — with findings documented in reports your project can act on. <strong style="color:var(--ink)">Experience. Technology. Real Solutions.</strong></p>
+        <p class="hero-motto">No job too small or too large.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#selector">Find your service</a>
+          <a class="btn btn-ghost" href="#services">View all services</a>
+        </div>
+        <p class="hero-contact"><span class="mono">General inquiries</span><a href="mailto:info@necinspections.com">info@necinspections.com</a> · <a class="tel" href="tel:+17244170234">(724) 417-0234</a></p>
+        <div class="hero-points">
+          <div><strong>10 service lines</strong><span>One point of contact for inspection &amp; QA</span></div>
+          <div><strong>Independent</strong><span>Third-party findings, reported as found</span></div>
+          <div><strong>Ground + aerial</strong><span>Shop, field, supplier site — and from the air</span></div>
+        </div>
+      </div>
+      <div class="hero-collage">
+        <figure class="hc-main">
+          <img src="assets/real-hero-trench.jpg" alt="NEC crew in hard hats and hi-vis guiding a large pipe on rollers inside a shored trench" />
+          <div class="hero-cap">
+            <div>
+              <span class="mono">Inspection · Quality · Infrastructure</span>
+              <p>Pittsburgh, PA — bridges, plants, pipelines &amp; AI centers</p>
+            </div>
+          </div>
+        </figure>
+        <div class="hc-tiles">
+          <figure class="hc-tile">
+            <img src="assets/real-homer-hydrotest.jpg" alt="Hydrostatic test setup at Homer City — white test tank on a steel skid, red pumps and hoses on a dirt site" loading="lazy" style="object-position:50% 68%" />
+            <figcaption>Energy &amp; Power</figcaption>
+          </figure>
+          <figure class="hc-tile">
+            <img src="assets/real-consulting-clamp.jpg" alt="Green coated pipeline with a clamp and alignment tool across a circumferential weld joint" loading="lazy" />
+            <figcaption>Piping &amp; Valves</figcaption>
+          </figure>
+          <figure class="hc-tile">
+            <img src="assets/drone-sunset.jpg" alt="An inspection drone in flight at sunset beside high-voltage transmission towers" loading="lazy" />
+            <figcaption>Drone Imaging</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <span class="mono">Services</span>
+      <ul>
+        <li><a href="#service-welding">Welding inspection</a></li>
+        <li><a href="#service-welder-qual">Welder qualification testing</a></li>
+        <li><a href="#service-coating">Coating inspection</a></li>
+        <li><a href="#service-nde">NDE</a></li>
+        <li><a href="#service-qaqc">QA/QC</a></li>
+        <li><a href="#service-drone">Drone inspection &amp; imaging</a></li>
+        <li><a href="#service-bridge">Bridge inspection</a></li>
+        <li><a href="#service-vendor">Vendor surveillance</a></li>
+        <li><a href="#service-expediting">Expediting</a></li>
+        <li><a href="#service-consulting">Technical consulting</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SERVICE SELECTOR -->
+  <section class="block" id="selector">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">Service selector</span>
+        <h2>Not sure which service you need?</h2>
+        <p>Answer three questions about your project. The selector recommends a primary service, flags supporting services, and builds the preparation checklist for your inquiry.</p>
+      </div>
+      <div class="selector">
+        <span class="mono">Guided selector</span>
+        <h3>Three questions, one recommendation</h3>
+        <p>There are no wrong answers — if your situation doesn't fit neatly, pick the closest option and note the details in your inquiry.</p>
+        <div class="sel-progress" id="selProgress" aria-hidden="true">
+          <span data-prog="0" class="on">1 · Situation</span>
+          <span data-prog="1">2 · Stage</span>
+          <span data-prog="2">3 · Main concern</span>
+          <span data-prog="3">Recommendation</span>
+        </div>
+        <div id="selBody">
+          <p class="sel-q" id="selQuestion"></p>
+          <div class="sel-opts" id="selOpts" role="group" aria-label="Selector options"></div>
+          <div class="sel-nav">
+            <button class="btn btn-light" type="button" id="selBack">Back</button>
+            <button class="btn btn-primary" type="button" id="selNext" disabled>Continue</button>
+          </div>
+        </div>
+        <div class="sel-result" id="selResult" role="status">
+          <div class="primary-rec">
+            <span class="mono">Recommended primary service</span>
+            <h4 id="recTitle"></h4>
+            <p id="recWhy"></p>
+          </div>
+          <div class="sel-support" id="recSupport"></div>
+          <div class="sel-check">
+            <h5>Have these ready for your inquiry</h5>
+            <ul id="recCheck"></ul>
+          </div>
+          <div class="sel-actions">
+            <button class="btn btn-primary" type="button" id="recApply">Start an inquiry with this recommendation</button>
+            <button class="btn btn-light" type="button" id="selRestart">Start over</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="block alt" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">Services</span>
+        <h2>Ten services, one standard: documented findings</h2>
+        <p>Each service below lists what's covered and what to have ready. Every engagement is scoped against your drawings, specifications, and acceptance criteria — and closes with a written record.</p>
+      </div>
+
+      <article class="svc" id="service-welding">
+        <div class="svc-photos">
+          <img src="assets/real-welding-bead.jpg" alt="Close-up of a weld bead on a steel gusset plate, showing heat tint beside the bolts" />
+          <img src="assets/real-welding-column.jpg" alt="Steel column base with a vertical weld bead and heat discoloration, bolts and an orange lift platform behind" loading="lazy" />
+        </div>
+        <div>
+          <span class="mono num">01 — Welding</span>
+          <h3>Welding inspection</h3>
+          <p>Third-party verification that welded work matches the drawings, the welding procedure, and your acceptance criteria — during fabrication, not after the piece has shipped or been erected.</p>
+          <ul class="gets">
+            <li>Fit-up, joint preparation &amp; material verification</li>
+            <li>WPS, PQR &amp; welder qualification document review</li>
+            <li>Visual weld inspection during and after welding</li>
+            <li>Dimensional checks against drawings</li>
+            <li>Defect identification, repair tracking &amp; re-inspection</li>
+            <li>Weld maps and final documentation packages</li>
+          </ul>
+          <p class="prep"><strong>Have ready:</strong> drawings, the applicable WPS, your specification and acceptance criteria, and the fabrication schedule.</p>
+          <button class="link-btn" type="button" data-service="Welding inspection">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="svc" id="service-welder-qual">
+        <div class="svc-photos">
+          <img src="assets/real-welding-column.jpg" alt="Steel column base with a vertical weld bead and heat discoloration, bolts and an orange lift platform behind" />
+          <img src="assets/real-consulting-clamp.jpg" alt="Green coated pipeline with a clamp and alignment tool across a circumferential weld joint" loading="lazy" />
+        </div>
+        <div>
+          <span class="mono num">02 — Qualification</span>
+          <h3>Welder qualification testing</h3>
+          <p>Qualify the people and the procedures before production welding starts. NEC witnesses welder performance qualification (WPQ) tests, certifies results, and develops or reviews WPS and PQR documents so the work is covered by a qualified procedure and a qualified welder — to the code your project invokes.</p>
+          <ul class="gets">
+            <li>Welder performance qualification (WPQ) testing</li>
+            <li>Test witnessing and certification</li>
+            <li>WPS and PQR development and review</li>
+            <li>Code compliance — AWS D1.1, ASME Section IX, and API 1104</li>
+            <li>Continuity and qualification record documentation</li>
+            <li>Coordination with welding inspection on production work</li>
+          </ul>
+          <p class="prep"><strong>Have ready:</strong> the applicable code, base metal and welding process, any existing WPS or PQR, and the number of welders to be tested.</p>
+          <button class="link-btn" type="button" data-service="Welder qualification testing">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="svc" id="service-coating">
+        <div class="svc-photos">
+          <img src="assets/real-coating-scaffold.jpg" alt="Suspended scaffold platform hanging along the brown metal-clad facade of a building, seen from the rooftop" style="object-position:50% 40%" />
+          <img src="assets/real-coating-patch.jpg" alt="Green pipe with a fresh light coating patch brushed over a weld, brush marks visible" loading="lazy" />
+          <img src="assets/real-coating-column.jpg" alt="Steel column with a fresh coating patch taped off in progress, beneath a wood-slat ceiling" loading="lazy" />
+        </div>
+        <div>
+          <span class="mono num">03 — Coatings</span>
+          <h3>Coating inspection</h3>
+          <p>Coating failures usually trace back to surface preparation or application conditions, not the paint itself. NEC verifies each stage — prep, application, and cure — against the coating specification before the work is covered up or shipped.</p>
+          <ul class="gets">
+            <li>Surface preparation verification — cleanliness &amp; profile</li>
+            <li>Ambient conditions monitoring before application</li>
+            <li>Wet and dry film thickness (DFT) readings</li>
+            <li>Coat-by-coat hold point checks</li>
+            <li>Cure, finish &amp; damage assessment</li>
+            <li>Documented readings tied to piece or area</li>
+          </ul>
+          <p class="prep"><strong>Have ready:</strong> the coating specification and product data sheets, required DFT range, and the application schedule.</p>
+          <button class="link-btn" type="button" data-service="Coating inspection">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="svc" id="service-nde">
+        <div class="svc-photos">
+          <img src="assets/real-nde-fittings.jpg" alt="Four machined steel fittings in a row on a bench, marked with red dye-penetrant bands from liquid penetrant testing" />
+          <img src="assets/real-nde-penetrant.jpg" alt="Gloved hands brushing red dye penetrant onto a machined steel fitting during liquid penetrant testing" loading="lazy" />
+        </div>
+        <div>
+          <span class="mono num">04 — NDE</span>
+          <h3>Nondestructive examination (NDE)</h3>
+          <p>Find the flaws you can't see — cracks, wall loss, and internal discontinuities — without cutting into the asset. Method selection is matched to the material, geometry, and the defect types your specification cares about.</p>
+          <ul class="gets">
+            <li>Visual testing (VT) — the baseline for every examination</li>
+            <li>Ultrasonic testing (UT) — thickness surveys &amp; weld examination</li>
+            <li>Magnetic particle testing (MT) — surface cracks in ferromagnetic materials</li>
+            <li>Liquid penetrant testing (PT) — surface-breaking defects</li>
+            <li>Corrosion and wall-loss mapping for in-service equipment</li>
+            <li>Written NDE reports with locations and results recorded</li>
+          </ul>
+          <p class="prep"><strong>Have ready:</strong> material and thickness information, access details, your examination specification, and any prior reports.</p>
+          <button class="link-btn" type="button" data-service="NDE (nondestructive examination)">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="svc" id="service-drone">
+        <img src="assets/drone-industrial.jpg" alt="Drone inspecting a rust-streaked industrial stack at a refining facility" />
+        <div>
+          <span class="mono num">05 — Drone</span>
+          <h3>Drone inspection &amp; imaging</h3>
+          <p>NEC's three-drone fleet documents the places that are expensive or hazardous to reach — stacks, tanks, roofs, towers, and structures — in close, high-resolution imagery, without scaffolding, lifts, or rope access in most cases. Drone operations are flown under FAA Part 107.</p>
+          <ul class="gets">
+            <li>High-resolution photo and video of elevated assets</li>
+            <li>Corrosion, coating &amp; damage documentation</li>
+            <li>Stacks, tanks, roofs, towers &amp; structural steel</li>
+            <li>Construction and project progress imaging</li>
+            <li>Pre- and post-outage or storm condition records</li>
+            <li>Imagery organized and delivered with your report</li>
+          </ul>
+          <p class="prep"><strong>Have ready:</strong> the site address, the assets to be flown, any site access or safety requirements, and your target date. Flights are planned around site rules and airspace authorization.</p>
+          <button class="link-btn" type="button" data-service="Drone inspection & imaging">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="svc" id="service-bridge">
+        <img src="assets/bridge.jpg" alt="Bridge inspectors in safety harnesses examining the steel girder of a highway bridge over a river" loading="lazy" />
+        <div>
+          <span class="mono num">06 — Bridges</span>
+          <h3>Bridge inspection</h3>
+          <p>Hands-on condition inspection of bridge structures — the steel, concrete, bearings, and connections that carry the load — with defects and deterioration documented by element, so owners and engineers can prioritize repairs and plan maintenance with a clear record.</p>
+          <ul class="gets">
+            <li>Element-by-element condition inspection — superstructure, substructure, deck &amp; bearings</li>
+            <li>Hands-on examination of steel members, connections &amp; fracture-critical elements</li>
+            <li>Section loss, corrosion &amp; coating condition documentation</li>
+            <li>Crack detection supported by NDE methods where required</li>
+            <li>Drone imaging of elements that are difficult or costly to access</li>
+            <li>Photo-documented findings and written condition reports</li>
+          </ul>
+          <p class="prep"><strong>Bridge inspection work for:</strong></p>
+          <div class="methods" style="margin:-8px 0 20px" aria-label="State departments of transportation">
+            <span>PennDOT — Pennsylvania</span>
+            <span>VDOT — Virginia</span>
+            <span>ODOT — Ohio</span>
+            <span>WVDOT — West Virginia</span>
+            <span>MassDOT — Massachusetts</span>
+          </div>
+          <p class="prep"><strong>Have ready:</strong> the bridge location and structure details, the inspection type and scope required, access and traffic-control constraints, and any prior inspection reports.</p>
+          <button class="link-btn" type="button" data-service="Bridge inspection">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <div class="svc-cards">
+        <article class="svc-card" id="service-qaqc">
+          <div class="card-photos quad">
+            <img src="assets/real-qaqc-caliper.jpg" alt="Inspector measuring a machined steel pipe fitting with calipers on a workbench" />
+            <img src="assets/real-qaqc-bolts.jpg" alt="Steel base plate with anchor bolts with yellow-painted tops and a weld bead along the edge" loading="lazy" />
+            <img src="assets/real-qaqc-ropegrab.jpg" alt="Close-up of a lifeline rope grab and fall-arrest device clipped to a synthetic rope on a scaffold platform" loading="lazy" style="object-position:50% 42%" />
+            <img src="assets/real-qaqc-hoist.jpg" alt="Scaffold hoist motor on a suspended platform, seen from below against a brown metal-clad building" loading="lazy" style="object-position:50% 32%" />
+          </div>
+          <div class="body">
+            <span class="mono num">07 — Quality</span>
+            <h3>QA/QC services</h3>
+            <p>Quality support that keeps fabrication and project work aligned with the plan — inspection and test plans, witnessed hold points, and documentation that closes out cleanly.</p>
+            <ul class="gets">
+              <li>Inspection &amp; test plan (ITP) review and support</li>
+              <li>Hold and witness point attendance</li>
+              <li>Material traceability and MTR review</li>
+              <li>Nonconformance and punch list tracking</li>
+              <li>Turnover and completion documentation packages</li>
+            </ul>
+            <p class="prep"><strong>Have ready:</strong> your quality plan or ITP, specifications, and the project schedule.</p>
+            <button class="link-btn" type="button" data-service="QA/QC services">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="svc-card" id="service-vendor">
+          <div class="card-photos">
+            <img src="assets/real-vendor-wrapped.jpg" alt="Electrical switchgear wrapped in clear plastic sheeting and roped off with caution tape, staged in a warehouse ready to ship" />
+            <img src="assets/real-vendor-switchgear.jpg" alt="Large grey electrical switchgear cabinets in a supplier's warehouse, one panel open" loading="lazy" />
+          </div>
+          <div class="body">
+            <span class="mono num">08 — Vendor</span>
+            <h3>Vendor surveillance</h3>
+            <p>Your eyes at the supplier's facility. NEC verifies that purchased equipment and materials are being built to the purchase order and specification — and reports status as it actually is, not as promised.</p>
+            <ul class="gets">
+              <li>Source inspection at supplier and fabricator facilities</li>
+              <li>Witness of tests, including factory acceptance tests</li>
+              <li>Progress verification against PO requirements</li>
+              <li>Pre-shipment and final release inspections</li>
+              <li>Documentation review — MTRs, certificates, test records</li>
+            </ul>
+            <p class="prep"><strong>Have ready:</strong> the purchase order, specifications and drawings, the supplier's location, and required delivery milestones.</p>
+            <button class="link-btn" type="button" data-service="Vendor surveillance">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="svc-card" id="service-expediting">
+          <img src="assets/real-expediting-jacking.jpg" alt="Pipe-jacking machine and a worker in a hard hat inside a shored trench during pipeline installation" style="object-position:50% 38%" />
+          <div class="body">
+            <span class="mono num">09 — Schedule</span>
+            <h3>Expediting</h3>
+            <p>Schedules slip quietly, then all at once. NEC's expediting keeps supplier commitments visible — verifying real progress in the shop, flagging risks early, and reporting what it will actually take to hit your date.</p>
+            <ul class="gets">
+              <li>Supplier status checks and milestone tracking</li>
+              <li>Shop visits to verify reported progress</li>
+              <li>Schedule risk and delay reporting</li>
+              <li>Submittal and documentation follow-up</li>
+              <li>Recovery-plan tracking through delivery</li>
+            </ul>
+            <p class="prep"><strong>Have ready:</strong> PO milestones, the required on-site delivery date, and supplier contact details.</p>
+            <button class="link-btn" type="button" data-service="Expediting">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="svc-card" id="service-consulting">
+          <div class="card-photos">
+            <img src="assets/real-consulting-clamp.jpg" alt="Green coated pipeline with a clamp and alignment tool fitted across a circumferential weld joint" />
+            <img src="assets/real-consulting-tank.jpg" alt="Two workers rigging a green vent on top of a large pale storage tank against a blue sky" loading="lazy" />
+          </div>
+          <div class="body">
+            <span class="mono num">10 — Consulting</span>
+            <h3>Technical consulting</h3>
+            <p>An experienced, independent technical opinion — before you commit to a scope, a repair, or a position in a dispute. NEC reviews the documents and the physical evidence, then gives you a straight answer in writing.</p>
+            <ul class="gets">
+              <li>Specification and drawing review</li>
+              <li>Inspection planning and scope definition</li>
+              <li>Condition assessments and second opinions</li>
+              <li>Repair approach and procedure review</li>
+              <li>Owner's representation on inspection matters</li>
+            </ul>
+            <p class="prep"><strong>Have ready:</strong> a short summary of the question, the relevant documents or photos, and any deadline driving the decision.</p>
+            <button class="link-btn" type="button" data-service="Technical consulting">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAPABILITIES & CREDENTIALS -->
+  <section class="block" id="capabilities">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">Capabilities &amp; credentials</span>
+        <h2>How NEC works, and on what basis</h2>
+        <p>Inspection is only useful if it's independent, performed to a stated standard, and documented well enough to stand up later. That's the basis NEC works to on every assignment.</p>
+      </div>
+      <div class="cap-grid">
+        <div class="cap">
+          <h3>Capabilities</h3>
+          <ul class="gets">
+            <li>Independent third-party inspection — NEC reports findings as found, for the party that engaged it</li>
+            <li>Shop, field, and supplier-site coverage for fabrication, construction, and in-service assets</li>
+            <li>Inspection performed to your drawings, specifications, purchase orders, and the codes and acceptance criteria they invoke</li>
+            <li>Aerial documentation with a three-drone fleet for elevated and hard-to-reach assets</li>
+            <li>Photo-documented reporting on every assignment — findings you can see, not just read about</li>
+          </ul>
+        </div>
+        <div class="cap">
+          <h3>Examination &amp; inspection methods</h3>
+          <p>The working toolkit across NEC's service lines:</p>
+          <div class="methods">
+            <span>VT — Visual</span>
+            <span>UT — Ultrasonic</span>
+            <span>MT — Magnetic particle</span>
+            <span>PT — Liquid penetrant</span>
+            <span>DFT measurement</span>
+            <span>Surface profile</span>
+            <span>Dimensional verification</span>
+            <span>WPQ testing</span>
+            <span>WPS / PQR review</span>
+            <span>Aerial imaging</span>
+          </div>
+          <p style="margin-top:14px">Method selection is confirmed in the scope, based on your specification, the material, and the conditions being examined.</p>
+        </div>
+        <div class="cap">
+          <h3>Certified Inspectors — Credentials</h3>
+          <p>Inspector qualifications and certifications vary by discipline, and projects require specific ones. Rather than a generic list, NEC confirms credentials the way your project will check them:</p>
+          <ul class="gets">
+            <li><strong style="color:var(--ink)">API 1169</strong> — NEC credential</li>
+            <li><strong style="color:var(--ink)">API 1184</strong> — NEC credential</li>
+            <li><strong style="color:var(--ink)">CWI</strong> — NEC credential</li>
+            <li><strong style="color:var(--ink)">FAA Part 107</strong> — NEC's drone operations credential, covering the drone inspection &amp; imaging service line</li>
+            <li><strong style="color:var(--ink)">AMPP CIP II</strong> — NEC credential</li>
+            <li><strong style="color:var(--ink)">SSPC Bridge Coating Inspector</strong> — NEC credential</li>
+            <li>Tell NEC the qualifications your specification or contract requires</li>
+            <li>NEC confirms the assigned inspector's qualifications against those requirements before mobilization</li>
+            <li>Qualification documentation is provided for your records on request</li>
+          </ul>
+          <p style="margin-top:16px"><strong style="color:var(--ink)">Standards &amp; credentialing bodies NEC works to:</strong></p>
+          <div class="methods" aria-label="Standards and credentialing bodies NEC works to">
+            <span>ASNT</span>
+            <span>ASME</span>
+            <span>API</span>
+            <span>AMPP</span>
+            <span>AWS</span>
+          </div>
+        </div>
+        <div class="cap">
+          <h3>What you receive</h3>
+          <ul class="gets">
+            <li>Written inspection reports with photo documentation</li>
+            <li>Measured results recorded against acceptance criteria — DFT readings, UT thickness data, dimensional checks</li>
+            <li>Punch lists and nonconformance items tracked to closure</li>
+            <li>Progress and status reports for surveillance and expediting assignments</li>
+            <li>Release and closeout documentation suitable for your project file</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="block alt" id="industries">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">Industries served</span>
+        <h2>Where NEC's services are put to work</h2>
+        <p>Owners, fabricators, contractors, and suppliers in these sectors use NEC's inspection, NDE, and QA/QC services to verify work and document condition.</p>
+      </div>
+      <div class="ind-photos">
+        <img src="assets/real-ind-rooftop.jpg" alt="Rooftop outrigger beam with stacked counterweights and yellow warning flagging, solar panels and a wooded hillside beyond" loading="lazy" style="object-position:50% 38%" />
+        <img src="assets/real-ind-tanks.jpg" alt="Two large blue storage tanks with caged ladders, a white pickup and a worker at the base" loading="lazy" />
+        <img src="assets/real-ind-watertower.jpg" alt="Pale-blue spherical water tower on a tall column against a clear blue sky" loading="lazy" />
+        <img src="assets/real-ind-building.jpg" alt="Modern building exterior walkway with a glass curtain wall and branching steel columns" loading="lazy" />
+        <img src="assets/real-ind-atrium.jpg" alt="Interior of a large modern building under construction, with a vaulted wood-slat ceiling and steel columns" loading="lazy" style="object-position:50% 30%" />
+      </div>
+      <div class="ind-grid">
+        <div class="ind"><h3>Energy &amp; Power</h3><p>Inspection, NDE, and condition documentation for power generation and energy facilities — piping, vessels, and structures.</p></div>
+        <div class="ind"><h3>Utilities &amp; Infrastructure</h3><p>Welding, coating, and QA/QC support for utility systems, water and wastewater assets, public infrastructure, and bridge inspection.</p></div>
+        <div class="ind"><h3>Fabrication &amp; Construction</h3><p>Shop and field inspection for structural steel and fabrication — weld quality, coating verification, and documentation that closes out.</p></div>
+        <div class="ind"><div class="ai-photos"><img src="assets/real-homer-hydrotest.jpg" alt="Hydrostatic test setup at Homer City, PA — white test tank on a steel skid with red test pumps and hoses" loading="lazy" style="object-position:50% 68%" /><img src="assets/real-homer-pipe.jpg" alt="Large black pipeline end with a bolted flange, valves and a test hose on rocky ground at Homer City, PA" loading="lazy" /></div><h3>AI Centers &amp; Power Plants</h3><p>Welding, coating, NDE, and QA/QC support for AI &amp; power plant construction centers in Homer City, PA, and Columbus, OH — including supporting infrastructure such as structural steel, piping, power and cooling systems, and vendor-supplied equipment.</p></div>
+        <div class="ind"><h3>Drone Technology</h3><p>Aerial inspection and imaging of stacks, tanks, roofs, and towers — close documentation without scaffolding or lifts in most cases.</p></div>
+        <div class="ind"><h3>NDE &amp; QA/QC</h3><p>Nondestructive examination and quality support that verify work against your specification and acceptance criteria.</p></div>
+        <div class="ind"><h3>Coatings &amp; Corrosion</h3><p>Surface preparation and coating verification, plus corrosion and wall-loss documentation for in-service assets.</p></div>
+        <div class="ind"><h3>Vendor Surveillance</h3><p>Independent eyes at supplier facilities — source inspection, test witnessing, and pre-shipment release checks.</p></div>
+        <div class="ind"><h3>Technical Consulting</h3><p>Independent technical opinions on specifications, condition, and repair decisions — in writing, before you commit.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS / EXPERIENCE -->
+  <section class="block" id="experience">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">Clients / Experience</span>
+        <h2>Major companies worked for</h2>
+        <p>NEC experience includes work for the following companies.</p>
+      </div>
+      <div class="comp-grid" role="list" aria-label="Major companies worked for">
+        <div class="comp" role="listitem"><span>Shell</span></div>
+        <div class="comp" role="listitem"><span>Bechtel</span></div>
+        <div class="comp" role="listitem"><span>Fluor</span></div>
+        <div class="comp" role="listitem"><span>TransCanada</span></div>
+        <div class="comp" role="listitem"><span>Enterprise Products</span></div>
+        <div class="comp" role="listitem"><span>FirstEnergy</span></div>
+        <div class="comp" role="listitem"><span>NGR</span></div>
+        <div class="comp" role="listitem"><span>Williams</span></div>
+        <div class="comp" role="listitem"><span>Florida Power &amp; Light</span></div>
+        <div class="comp" role="listitem"><span>Kiewit</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="block" id="process" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">Process</span>
+        <h2>From inquiry to closeout</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="n">01</span><h3>Share the scope</h3><p>Send the inquiry form or email with your drawings, specifications, PO, or ITP — whatever defines the work.</p></div>
+        <div class="step"><span class="n">02</span><h3>Confirm the plan</h3><p>NEC confirms scope, inspection points, schedule, site access, and the inspector qualifications your project requires.</p></div>
+        <div class="step"><span class="n">03</span><h3>Inspection</h3><p>Work is performed and documented on site — measurements, photos, and findings recorded as they happen.</p></div>
+        <div class="step"><span class="n">04</span><h3>Report</h3><p>You receive a written, photo-documented report with results against your acceptance criteria and any items needing action.</p></div>
+        <div class="step"><span class="n">05</span><h3>Closeout</h3><p>Punch and nonconformance items are tracked through correction and re-inspection until the package closes.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block alt" id="about">
+    <div class="wrap about-grid">
+      <img src="assets/hero.jpg" alt="An NEC inspector in a hard hat and safety vest recording findings on a clipboard at an industrial facility" />
+      <div>
+        <span class="mono">About NEC</span>
+        <h2>An independent set of eyes, working for you</h2>
+        <p>Northeastern Consultants LLC was built on a simple idea: <strong>expensive decisions go better when someone independent has actually looked</strong> — at the weld, the coating, the supplier's shop floor, or the top of the stack.</p>
+        <p>NEC combines hands-on inspection, welder qualification testing, and NDE with drone-based aerial documentation, vendor surveillance, and expediting, so quality and schedule risks surface while there's still time to act on them. You get the measurements, the photos, and a plain-language written record.</p>
+        <p>NEC doesn't fabricate, coat, or repair what it inspects. The report is the product — and it says what was found.</p>
+        <p class="sig">Raymond Pawlik <span>Chief Inspector II, Northeastern Consultants LLC</span> <span class="sig-contact">General inquiries: <a href="mailto:info@necinspections.com">info@necinspections.com</a> · <a href="tel:+17244170234">(724) 417-0234</a> · Pittsburgh, PA</span></p>
+        <figure class="about-logo"><img src="assets/nec-logo.png" alt="Northeastern Consultants LLC logo — API 1169, API 1184, CWI, NDE, FAA 107" loading="lazy" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="mono">FAQ</span>
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>I'm not sure which service I need. Where do I start?</summary>
+          <p>Use the <a href="#selector">service selector</a> above — three questions about your situation, stage, and main concern produce a recommended service and a checklist of what to have ready. Or choose "Not sure yet" in the inquiry form and describe the situation; NEC will recommend the right scope.</p>
+        </details>
+        <details>
+          <summary>What should I send with my inquiry?</summary>
+          <p>Whatever defines the work: drawings, specifications, purchase order, inspection and test plan, coating or welding procedures, and your required dates. The selector and each service section list the specific items that help most. Don't have them all? Send what you have — scope gets confirmed with you before any work starts.</p>
+        </details>
+        <details>
+          <summary>What certifications do NEC's inspectors hold?</summary>
+          <p>Requirements differ by project and discipline, so NEC confirms credentials per assignment: tell us what your specification or contract requires, and NEC will confirm the assigned inspector's qualifications and provide documentation before mobilization. NEC credentials include API 1169, API 1184, CWI, AMPP CIP II, and SSPC Bridge Coating Inspector. Drone operations are flown under FAA Part 107. See <a href="#capabilities">Capabilities &amp; credentials</a>.</p>
+        </details>
+        <details>
+          <summary>What does welder qualification testing cover?</summary>
+          <p>NEC witnesses and certifies welder performance qualification (WPQ) tests, develops and reviews WPS and PQR documents, and checks code compliance to AWS D1.1, ASME Section IX, and API 1104. Send the applicable code, the welding process, any existing procedure documents, and how many welders need to be tested.</p>
+        </details>
+        <details>
+          <summary>What's the difference between vendor surveillance and expediting?</summary>
+          <p>Vendor surveillance verifies quality — that the supplier is building to the PO and specification, with inspections and test witnessing at the supplier's facility. Expediting verifies schedule — real progress against milestones, with risks flagged early enough to act. Many purchase orders need both, and they can be combined in one assignment.</p>
+        </details>
+        <details>
+          <summary>What do I need for a drone inspection?</summary>
+          <p>The site address, the assets to be documented, your target date, and any site access or safety requirements. Flights are planned around site rules and airspace authorization, and the imagery is delivered organized with your report.</p>
+        </details>
+        <details>
+          <summary>How do I reach NEC directly?</summary>
+          <p>Email <a href="mailto:info@necinspections.com">info@necinspections.com</a> or call <a href="tel:+17244170234">(724) 417-0234</a> — or use the inquiry form below, which builds a complete email draft in your own mail app, addressed to NEC.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / INQUIRY -->
+  <section class="block alt" id="request">
+    <div class="wrap contact-grid">
+      <div class="contact-info">
+        <span class="mono">Contact</span>
+        <h2>Start an inquiry</h2>
+        <p>Tell us about the project and what needs verifying. The form builds an email draft addressed to NEC — review it, hit send in your mail app, and we'll take it from there.</p>
+        <div class="info-row">
+          <span class="mono">Email — inquiries</span>
+          <a href="mailto:info@necinspections.com">info@necinspections.com</a>
+        </div>
+        <div class="info-row">
+          <span class="mono">Phone</span>
+          <a href="tel:+17244170234">(724) 417-0234</a>
+        </div>
+        <div class="info-row">
+          <span class="mono">Direct — Raymond Pawlik, Chief Inspector II</span>
+          <a href="mailto:rpawlik@necinspections.com">rpawlik@necinspections.com</a>
+        </div>
+        <div class="info-row">
+          <span class="mono">Location</span>
+          <p>Pittsburgh, PA</p>
+        </div>
+        <div class="info-row">
+          <span class="mono">Web</span>
+          <a href="https://necinspections.com" target="_blank" rel="noopener">necinspections.com</a>
+        </div>
+        <div class="info-row">
+          <span class="mono">Company</span>
+          <p>Northeastern Consultants LLC (NEC)</p>
+        </div>
+      </div>
+
+      <form class="request" id="reqForm" novalidate>
+        <h3>Project inquiry</h3>
+        <p>Fields marked optional can be left blank — we'll confirm the details with you.</p>
+        <div class="frow">
+          <div class="field">
+            <label for="fName">Your name</label>
+            <input id="fName" name="name" type="text" autocomplete="name" placeholder="e.g. Jordan Miller" />
+          </div>
+          <div class="field">
+            <label for="fCompany">Company <span>(optional)</span></label>
+            <input id="fCompany" name="company" type="text" autocomplete="organization" placeholder="Your company" />
+          </div>
+        </div>
+        <div class="frow">
+          <div class="field">
+            <label for="fContact">Email or phone</label>
+            <input id="fContact" name="contact" type="text" autocomplete="email" placeholder="How should we reach you?" />
+          </div>
+          <div class="field">
+            <label for="fService">Service needed</label>
+            <select id="fService" name="service">
+              <option>Welding inspection</option>
+              <option>Welder qualification testing</option>
+              <option>Coating inspection</option>
+              <option>NDE (nondestructive examination)</option>
+              <option>QA/QC services</option>
+              <option>Drone inspection &amp; imaging</option>
+              <option>Bridge inspection</option>
+              <option>Vendor surveillance</option>
+              <option>Expediting</option>
+              <option>Technical consulting</option>
+              <option>Combination of services</option>
+              <option>Not sure yet — advise me</option>
+            </select>
+          </div>
+        </div>
+        <div class="frow">
+          <div class="field">
+            <label for="fLocation">Project / site location <span>(optional)</span></label>
+            <input id="fLocation" name="location" type="text" placeholder="City, state — or supplier location" />
+          </div>
+          <div class="field">
+            <label for="fStage">Project stage</label>
+            <select id="fStage" name="stage">
+              <option>Planning / pre-award</option>
+              <option>Fabrication or production underway</option>
+              <option>Complete — pre-shipment or acceptance</option>
+              <option>In service / operating asset</option>
+              <option>Behind schedule — needs attention</option>
+            </select>
+          </div>
+        </div>
+        <div class="frow">
+          <div class="field">
+            <label for="fWhen">Target date <span>(optional)</span></label>
+            <input id="fWhen" name="when" type="text" placeholder="e.g. Inspection needed week of Nov 16" />
+          </div>
+          <div class="field">
+            <label for="fDocs">Specs / documents that apply <span>(optional)</span></label>
+            <input id="fDocs" name="docs" type="text" placeholder="e.g. Project spec, PO, ITP, WPS — list what you have" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="fNotes">Project details <span>(optional)</span></label>
+          <textarea id="fNotes" name="notes" placeholder="e.g. 40 tons of structural steel in fabrication, DFT checks required before shipment, supplier two weeks behind on milestones…"></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Build my email draft</button>
+        </div>
+        <p class="form-note">This opens your own mail app with the message addressed to NEC at info@necinspections.com. Nothing is sent from this page.</p>
+        <div class="result" id="reqResult" role="status">
+          <strong>Your inquiry is ready.</strong>
+          <pre id="reqSummary"></pre>
+          <div class="form-actions">
+            <a class="btn btn-primary btn-small" id="mailtoBtn" href="#">Open email draft</a>
+            <button class="btn btn-ghost btn-small" type="button" id="copyBtn">Copy inquiry text</button>
+          </div>
+          <p class="form-note" id="copyNote"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+      <a class="brand" href="#top" style="text-decoration:none;color:#fff">
+        <svg class="globe" width="32" height="32" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="23" r="18" stroke="#8fd0ff" stroke-width="2.5"/><ellipse cx="24" cy="23" rx="8.5" ry="18" stroke="#1e9dff" stroke-width="2"/><path d="M6 23h36M9 14.5h30M9 31.5h30" stroke="#1e9dff" stroke-width="2"/><path d="M4 40c11 6 29 6 40-2" stroke="#8fd0ff" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <span class="nec">NEC<span>.</span></span>
+        <span class="full">Northeastern Consultants LLC</span>
+      </a>
+      <p class="footer-contact">General inquiries: <a href="mailto:info@necinspections.com">info@necinspections.com</a> · (724) 417-0234 · Pittsburgh, PA</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#selector">Service selector</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#industries">Industries</a>
+        <a href="#experience">Experience</a>
+        <a href="#request">Start an inquiry</a>
+      </nav>
+    </div>
+    <div class="card-strip" aria-label="Credentials and services">
+      <span>API 1169</span><span>API 1184</span><span>CWI</span><span>FAA Part 107</span><span>AMPP CIP II</span><span>SSPC Bridge Coating Inspector</span><span>Welding</span><span>Welder Qualification</span><span>Coatings</span><span>QA/QC</span><span>NDE</span><span>Drone Imaging</span><span>Bridge Inspection</span><span>Expediting</span><span>Technical Support</span>
+    </div>
+    <div class="fine">
+      <span>© 2026 Northeastern Consultants LLC. All rights reserved.</span>
+      <span>Building a Safer, Stronger Tomorrow · Pittsburgh, PA · <a href="mailto:info@necinspections.com" style="color:#dbe7f0">info@necinspections.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* ================= service data ================= */
+  var SERVICES = {
+    welding: {
+      name: "Welding inspection",
+      why: "Your situation centers on welded work. NEC verifies fit-up, procedure compliance, and finished weld quality against your drawings and acceptance criteria — while repairs are still cheap to make.",
+      prep: ["Drawings for the welded work","Applicable WPS (welding procedure specification)","Your specification & acceptance criteria","Fabrication schedule and inspection points"]
+    },
+    welderqual: {
+      name: "Welder qualification testing",
+      why: "You need welders and procedures qualified before production welding starts. NEC witnesses WPQ tests, certifies results, and develops or reviews WPS and PQR documents for AWS D1.1, ASME Section IX, and API 1104.",
+      prep: ["Applicable code (AWS D1.1, ASME Section IX, or API 1104)","Base metal, process, and position to be qualified","Existing WPS or PQR, if any","Number of welders to be tested"]
+    },
+    coating: {
+      name: "Coating inspection",
+      why: "Coating performance is decided at surface prep and application. NEC verifies each stage — prep, conditions, film thickness, and cure — against the coating specification before the work ships or is covered up.",
+      prep: ["Coating specification & product data sheets","Required dry film thickness (DFT) range","Surface preparation requirements","Application schedule"]
+    },
+    nde: {
+      name: "NDE (nondestructive examination)",
+      why: "You need to know what's happening below the surface without damaging the asset. NEC matches the examination method — UT, MT, PT, VT — to the material and the flaws you're concerned about, and reports results with locations recorded.",
+      prep: ["Material & thickness information","Access details for the areas to be examined","Your examination specification or procedure","Any prior inspection reports"]
+    },
+    qaqc: {
+      name: "QA/QC services",
+      why: "Your project needs quality built into the process, not inspected in at the end. NEC supports your inspection and test plan, attends hold and witness points, and keeps documentation closing out as work proceeds.",
+      prep: ["Quality plan or inspection & test plan (ITP)","Project specifications","Project schedule & key milestones","Documentation / turnover requirements"]
+    },
+    bridge: {
+      name: "Bridge inspection",
+      why: "Your asset is a bridge that needs its condition verified and documented. NEC performs hands-on, element-by-element inspection — superstructure, substructure, deck, and bearings — with defects photo-documented in a written condition report.",
+      prep: ["Bridge location & structure details (type, length, year built)","Inspection type & scope required","Access & traffic-control constraints","Prior inspection reports, if available"]
+    },
+    drone: {
+      name: "Drone inspection & imaging",
+      why: "The assets you need documented are elevated, large, or hard to reach safely. NEC's drone fleet captures close, high-resolution imagery without scaffolding or lifts in most cases, delivered organized with your report.",
+      prep: ["Site address","List of assets to be flown / documented","Site access & safety requirements","Target date"]
+    },
+    vendor: {
+      name: "Vendor surveillance",
+      why: "Work is happening at a supplier's facility and you need independent eyes on it. NEC verifies fabrication against the purchase order and specification, witnesses tests, and reports status as it actually is.",
+      prep: ["Purchase order & its requirements","Specifications & drawings for the order","Supplier name & facility location","Required delivery milestones"]
+    },
+    expediting: {
+      name: "Expediting",
+      why: "Your main risk is the date, not the drawing. NEC tracks supplier milestones, verifies reported progress in the shop, and flags schedule risk early enough for you to act on it.",
+      prep: ["Purchase order & milestone schedule","Required on-site delivery date","Supplier contact details","Current status as last reported to you"]
+    },
+    consulting: {
+      name: "Technical consulting",
+      why: "You need an independent technical answer before making a decision. NEC reviews the documents and the physical evidence and gives you a straight, written opinion you can rely on.",
+      prep: ["Short summary of the question or decision","Relevant documents, specs, or photos","Any deadline driving the decision","Prior reports or correspondence, if any"]
+    }
+  };
+  var ORDER = ["welding","welderqual","coating","nde","qaqc","drone","bridge","vendor","expediting","consulting"];
+
+  /* ================= selector ================= */
+  var QUESTIONS = [
+    {
+      q: "What best describes your situation?",
+      opts: [
+        { t:"Welded fabrication or construction", s:"Structural steel, piping, vessels, or other welded work", w:{welding:3, nde:2, qaqc:1, welderqual:1} },
+        { t:"Welder qualification or welding procedures", s:"WPQ testing, WPS/PQR development, or code compliance for welders", w:{welderqual:5, welding:1, qaqc:1} },
+        { t:"Coated or painted steel", s:"New coating work, recoating, or coating condition questions", w:{coating:3, qaqc:1, consulting:1} },
+        { t:"Equipment or materials from a supplier", s:"A purchase order is — or will be — with a fabricator or vendor", w:{vendor:3, expediting:2, qaqc:1} },
+        { t:"An existing structure or operating asset", s:"Condition, corrosion, or damage questions on something in service", w:{drone:2, nde:2, consulting:2, welding:1, bridge:1} },
+        { t:"A bridge that needs condition inspection", s:"A highway or rail bridge due for inspection or condition documentation", w:{bridge:3, drone:1, nde:1} },
+        { t:"Not sure yet", s:"A problem or decision I need help defining", w:{consulting:3, qaqc:1} }
+      ]
+    },
+    {
+      q: "What stage is the work at?",
+      opts: [
+        { t:"Planning — before work or procurement starts", s:"Specs, suppliers, or approach not yet locked in", w:{consulting:2, qaqc:2, vendor:1, welderqual:2} },
+        { t:"In fabrication or production now", s:"Work is underway in a shop or in the field", w:{qaqc:2, vendor:2, welding:1, coating:1, welderqual:1} },
+        { t:"Complete — before shipment or acceptance", s:"Final checks, release, or turnover coming up", w:{vendor:3, expediting:2, qaqc:1} },
+        { t:"In service / operating", s:"An installed asset that needs condition verification", w:{nde:2, drone:2, coating:1, welding:1, bridge:2} },
+        { t:"Behind schedule", s:"A supplier or project slipping against committed dates", w:{expediting:3, vendor:2, consulting:1} }
+      ]
+    },
+    {
+      q: "What's your main concern?",
+      opts: [
+        { t:"Verifying it meets the specification", s:"Quality and conformance are the priority", w:{qaqc:3, welding:1, coating:1, vendor:1, welderqual:1} },
+        { t:"Qualifying welders or welding procedures", s:"WPQ tests, WPS/PQR review, or code compliance", w:{welderqual:4, welding:1, qaqc:1} },
+        { t:"Hidden flaws or corrosion", s:"Problems that aren't visible on the surface", w:{nde:3, drone:1} },
+        { t:"Delivery date confidence", s:"Knowing whether the schedule is real", w:{expediting:3, vendor:1} },
+        { t:"Documenting condition — including hard-to-reach areas", s:"A visual record of elevated or inaccessible assets", w:{drone:3, consulting:1, bridge:1} },
+        { t:"Getting independent technical advice", s:"A second opinion or help deciding what to do", w:{consulting:3, qaqc:1} }
+      ]
+    }
+  ];
+  var step = 0;
+  var answers = [null, null, null];
+  var selQuestion = document.getElementById('selQuestion');
+  var selOpts = document.getElementById('selOpts');
+  var selBack = document.getElementById('selBack');
+  var selNext = document.getElementById('selNext');
+  var selResult = document.getElementById('selResult');
+  var selBody = document.getElementById('selBody');
+  var progSpans = Array.prototype.slice.call(document.querySelectorAll('#selProgress span'));
+  var lastRec = null;
+
+  function renderStep(){
+    var data = QUESTIONS[step];
+    selQuestion.textContent = "Question " + (step + 1) + " of 3 — " + data.q;
+    selOpts.innerHTML = '';
+    data.opts.forEach(function(opt, i){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-pressed', answers[step] === i ? 'true' : 'false');
+      var st = document.createElement('strong'); st.textContent = opt.t;
+      var sp = document.createElement('span'); sp.textContent = opt.s;
+      b.appendChild(st); b.appendChild(sp);
+      b.addEventListener('click', function(){
+        answers[step] = i;
+        Array.prototype.forEach.call(selOpts.children, function(c){ c.setAttribute('aria-pressed','false'); });
+        b.setAttribute('aria-pressed','true');
+        selNext.disabled = false;
+      });
+      selOpts.appendChild(b);
+    });
+    selBack.disabled = step === 0;
+    selBack.style.visibility = step === 0 ? 'hidden' : 'visible';
+    selNext.textContent = step === 2 ? 'See my recommendation' : 'Continue';
+    selNext.disabled = answers[step] === null;
+    progSpans.forEach(function(sp, i){
+      sp.className = i === step ? 'on' : (i < step ? 'done' : '');
+    });
+  }
+  function showResult(){
+    var scores = {};
+    ORDER.forEach(function(k){ scores[k] = 0; });
+    answers.forEach(function(a, qi){
+      if (a === null) return;
+      var w = QUESTIONS[qi].opts[a].w;
+      Object.keys(w).forEach(function(k){ scores[k] += w[k]; });
+    });
+    var ranked = ORDER.slice().sort(function(x, y){ return scores[y] - scores[x]; });
+    var primary = ranked[0];
+    var support = ranked.slice(1).filter(function(k){ return scores[k] > 0; }).slice(0, 2);
+    lastRec = { primary: primary, support: support, scores: scores };
+    document.getElementById('recTitle').textContent = SERVICES[primary].name;
+    document.getElementById('recWhy').textContent = SERVICES[primary].why;
+    var sup = document.getElementById('recSupport');
+    sup.innerHTML = '';
+    support.forEach(function(k){
+      var d = document.createElement('div');
+      var st = document.createElement('strong'); st.textContent = 'Also consider: ' + SERVICES[k].name;
+      var sp = document.createElement('span'); sp.textContent = SERVICES[k].why;
+      d.appendChild(st); d.appendChild(sp);
+      sup.appendChild(d);
+    });
+    sup.style.display = support.length ? '' : 'none';
+    var chk = document.getElementById('recCheck');
+    chk.innerHTML = '';
+    var items = SERVICES[primary].prep.slice();
+    support.forEach(function(k){
+      SERVICES[k].prep.forEach(function(p){ if (items.indexOf(p) === -1) items.push(p); });
+    });
+    items.slice(0, 6).forEach(function(p){
+      var li = document.createElement('li'); li.textContent = p; chk.appendChild(li);
+    });
+    progSpans.forEach(function(sp, i){ sp.className = i === 3 ? 'on' : 'done'; });
+    selBody.style.display = 'none';
+    selResult.classList.add('show');
+    selResult.scrollIntoView({behavior:'smooth', block:'nearest'});
+  }
+  selNext.addEventListener('click', function(){
+    if (step < 2){ step++; renderStep(); } else { showResult(); }
+  });
+  selBack.addEventListener('click', function(){
+    if (step > 0){ step--; renderStep(); }
+  });
+  document.getElementById('selRestart').addEventListener('click', function(){
+    step = 0; answers = [null, null, null]; lastRec = null;
+    selResult.classList.remove('show');
+    selBody.style.display = '';
+    renderStep();
+    document.getElementById('selector').scrollIntoView({behavior:'smooth'});
+  });
+  renderStep();
+
+  /* ================= form wiring ================= */
+  var serviceSelect = document.getElementById('fService');
+  var stageSelect = document.getElementById('fStage');
+  var notesField = document.getElementById('fNotes');
+  function selectByText(sel, text){
+    for (var i = 0; i < sel.options.length; i++){
+      if (sel.options[i].text === text){ sel.selectedIndex = i; return true; }
+    }
+    return false;
+  }
+  document.querySelectorAll('[data-service]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      selectByText(serviceSelect, btn.getAttribute('data-service'));
+      document.getElementById('request').scrollIntoView({behavior:'smooth'});
+      document.getElementById('fName').focus({preventScroll:true});
+    });
+  });
+  document.getElementById('recApply').addEventListener('click', function(){
+    if (!lastRec) return;
+    var names = [SERVICES[lastRec.primary].name].concat(lastRec.support.map(function(k){ return SERVICES[k].name; }));
+    if (!selectByText(serviceSelect, SERVICES[lastRec.primary].name)){
+      selectByText(serviceSelect, 'Combination of services');
+    }
+    if (lastRec.support.length){ selectByText(serviceSelect, 'Combination of services'); }
+    var ansSummary = answers.map(function(a, qi){
+      return QUESTIONS[qi].opts[a].t;
+    });
+    var lines = [
+      'Service selector recommendation: ' + names.join(' + '),
+      'My situation: ' + ansSummary[0],
+      'Stage: ' + ansSummary[1],
+      'Main concern: ' + ansSummary[2],
+      '',
+      'Documents I can provide: ' + SERVICES[lastRec.primary].prep.join('; ') + '.'
+    ];
+    notesField.value = lines.join('\n') + (notesField.value ? '\n\n' + notesField.value : '');
+    document.getElementById('request').scrollIntoView({behavior:'smooth'});
+    document.getElementById('fName').focus({preventScroll:true});
+  });
+
+  /* ================= inquiry form -> mailto draft ================= */
+  var form = document.getElementById('reqForm');
+  var result = document.getElementById('reqResult');
+  var summary = document.getElementById('reqSummary');
+  var mailtoBtn = document.getElementById('mailtoBtn');
+  var copyBtn = document.getElementById('copyBtn');
+  var copyNote = document.getElementById('copyNote');
+  var lastText = '';
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var company = document.getElementById('fCompany').value.trim();
+    var contact = document.getElementById('fContact').value.trim();
+    var service = serviceSelect.value;
+    var location = document.getElementById('fLocation').value.trim();
+    var stage = stageSelect.value;
+    var when = document.getElementById('fWhen').value.trim();
+    var docs = document.getElementById('fDocs').value.trim();
+    var notes = notesField.value.trim();
+    var lines = [
+      'Project inquiry — Northeastern Consultants LLC',
+      '',
+      'Name: ' + (name || '(not provided)'),
+      'Company: ' + (company || '(not provided)'),
+      'Contact: ' + (contact || '(not provided)'),
+      'Service: ' + service,
+      'Project / site location: ' + (location || '(not provided)'),
+      'Project stage: ' + stage,
+      'Target date: ' + (when || '(not provided)'),
+      'Specs / documents available: ' + (docs || '(not provided)')
+    ];
+    if (notes){ lines.push('', 'Project details:', notes); }
+    lastText = lines.join('\n');
+    summary.textContent = lastText;
+    var subject = 'Project inquiry — ' + service + (company ? ' — ' + company : '');
+    mailtoBtn.href = 'mailto:info@necinspections.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lastText);
+    copyNote.textContent = '';
+    result.classList.add('show');
+    result.scrollIntoView({behavior:'smooth', block:'nearest'});
+  });
+  copyBtn.addEventListener('click', function(){
+    function done(){ copyNote.textContent = 'Copied — paste it into any email or message to NEC.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastText).then(done, function(){ copyNote.textContent = 'Copy was blocked by the browser — you can select the text above instead.'; });
+    } else {
+      copyNote.textContent = 'Copy is not available here — you can select the text above instead.';
+    }
+  });
+})();
+</script>
+</body>
+</html>
