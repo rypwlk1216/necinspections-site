@@ -273,6 +273,9 @@
   .svc-card .gets{grid-template-columns:1fr; margin-bottom:16px}
   .svc-card .prep{margin-bottom:18px}
   .svc-card .link-btn{margin-top:auto; align-self:flex-start}
+  .svc h3 a,.svc-card h3 a{text-decoration:none}
+  .svc h3 a:hover,.svc-card h3 a:hover{color:var(--accent)}
+  .svc-links{display:flex; flex-wrap:wrap; gap:14px 22px; align-items:center}
   @media (max-width:820px){ .svc-cards{grid-template-columns:1fr} }
 
   /* ---------- selector ---------- */
@@ -712,12 +715,12 @@
     <div class="wrap">
       <span class="mono">Services</span>
       <ul>
-        <li><a href="#service-welding">Welding inspection</a></li>
-        <li><a href="#service-welder-qual">Welder qualification testing</a></li>
-        <li><a href="#service-coating">Coating inspection</a></li>
+        <li><a href="/welding-inspection/">Welding inspection</a></li>
+        <li><a href="/welder-qualification-testing/">Welder qualification testing</a></li>
+        <li><a href="/coating-inspection/">Coating inspection</a></li>
         <li><a href="#service-nde">NDE</a></li>
         <li><a href="#service-qaqc">QA/QC</a></li>
-        <li><a href="#service-drone">Drone inspection &amp; imaging</a></li>
+        <li><a href="/drone-inspection-mapping/">Drone inspection &amp; imaging</a></li>
         <li><a href="#service-bridge">Bridge inspection</a></li>
         <li><a href="#service-vendor">Vendor surveillance</a></li>
         <li><a href="#service-expediting">Expediting</a></li>
@@ -788,7 +791,7 @@
         </div>
         <div>
           <span class="mono num">01 — Welding</span>
-          <h3>Welding inspection</h3>
+          <h3><a href="/welding-inspection/">Welding inspection</a></h3>
           <p>Third-party verification that welded work matches the drawings, the welding procedure, and your acceptance criteria — during fabrication, not after the piece has shipped or been erected.</p>
           <ul class="gets">
             <li>Fit-up, joint preparation &amp; material verification</li>
@@ -799,7 +802,10 @@
             <li>Weld maps and final documentation packages</li>
           </ul>
           <p class="prep"><strong>Have ready:</strong> drawings, the applicable WPS, your specification and acceptance criteria, and the fabrication schedule.</p>
-          <button class="link-btn" type="button" data-service="Welding inspection">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          <div class="svc-links">
+            <a class="link-btn" href="/welding-inspection/">Welding inspection services in Pittsburgh &amp; Western PA <span aria-hidden="true">→</span></a>
+            <button class="link-btn" type="button" data-service="Welding inspection">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          </div>
         </div>
       </article>
 
@@ -810,7 +816,7 @@
         </div>
         <div>
           <span class="mono num">02 — Qualification</span>
-          <h3>Welder qualification testing</h3>
+          <h3><a href="/welder-qualification-testing/">Welder qualification testing</a></h3>
           <p>Qualify the people and the procedures before production welding starts. NEC witnesses welder performance qualification (WPQ) tests, certifies results, and develops or reviews WPS and PQR documents so the work is covered by a qualified procedure and a qualified welder — to the code your project invokes.</p>
           <ul class="gets">
             <li>Welder performance qualification (WPQ) testing</li>
@@ -821,7 +827,10 @@
             <li>Coordination with welding inspection on production work</li>
           </ul>
           <p class="prep"><strong>Have ready:</strong> the applicable code, base metal and welding process, any existing WPS or PQR, and the number of welders to be tested.</p>
-          <button class="link-btn" type="button" data-service="Welder qualification testing">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          <div class="svc-links">
+            <a class="link-btn" href="/welder-qualification-testing/">Welder qualification testing in Pittsburgh &amp; Western PA <span aria-hidden="true">→</span></a>
+            <button class="link-btn" type="button" data-service="Welder qualification testing">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          </div>
         </div>
       </article>
 
@@ -833,7 +842,7 @@
         </div>
         <div>
           <span class="mono num">03 — Coatings</span>
-          <h3>Coating inspection</h3>
+          <h3><a href="/coating-inspection/">Coating inspection</a></h3>
           <p>Coating failures usually trace back to surface preparation or application conditions, not the paint itself. NEC verifies each stage — prep, application, and cure — against the coating specification before the work is covered up or shipped.</p>
           <ul class="gets">
             <li>Surface preparation verification — cleanliness &amp; profile</li>
@@ -844,7 +853,10 @@
             <li>Documented readings tied to piece or area</li>
           </ul>
           <p class="prep"><strong>Have ready:</strong> the coating specification and product data sheets, required DFT range, and the application schedule.</p>
-          <button class="link-btn" type="button" data-service="Coating inspection">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          <div class="svc-links">
+            <a class="link-btn" href="/coating-inspection/">Coating inspection services in Pittsburgh &amp; Western PA <span aria-hidden="true">→</span></a>
+            <button class="link-btn" type="button" data-service="Coating inspection">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          </div>
         </div>
       </article>
 
@@ -874,7 +886,7 @@
         <img src="assets/drone-industrial.jpg" alt="Drone inspecting a rust-streaked industrial stack at a refining facility" />
         <div>
           <span class="mono num">05 — Drone</span>
-          <h3>Drone inspection &amp; imaging</h3>
+          <h3><a href="/drone-inspection-mapping/">Drone inspection &amp; imaging</a></h3>
           <p>NEC's three-drone fleet documents the places that are expensive or hazardous to reach — stacks, tanks, roofs, towers, and structures — in close, high-resolution imagery, without scaffolding, lifts, or rope access in most cases. Drone operations are flown under FAA Part 107.</p>
           <ul class="gets">
             <li>High-resolution photo and video of elevated assets</li>
@@ -885,7 +897,10 @@
             <li>Imagery organized and delivered with your report</li>
           </ul>
           <p class="prep"><strong>Have ready:</strong> the site address, the assets to be flown, any site access or safety requirements, and your target date. Flights are planned around site rules and airspace authorization.</p>
-          <button class="link-btn" type="button" data-service="Drone inspection & imaging">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          <div class="svc-links">
+            <a class="link-btn" href="/drone-inspection-mapping/">Drone inspection, mapping &amp; 3D modeling in Pittsburgh &amp; Western PA <span aria-hidden="true">→</span></a>
+            <button class="link-btn" type="button" data-service="Drone inspection & imaging">Prepare an inquiry for this service <span aria-hidden="true">→</span></button>
+          </div>
         </div>
       </article>
 
@@ -1332,6 +1347,10 @@
       </div>
       <nav aria-label="Footer">
         <a href="#services">Services</a>
+        <a href="/welding-inspection/">Welding inspection</a>
+        <a href="/welder-qualification-testing/">Welder qualification testing</a>
+        <a href="/coating-inspection/">Coating inspection</a>
+        <a href="/drone-inspection-mapping/">Drone inspection &amp; mapping</a>
         <a href="#selector">Service selector</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#industries">Industries</a>
